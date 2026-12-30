@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Tesla sign-in result</title></head>
+<body style="font-family:sans-serif;max-width:40em;margin:3em auto">
+<h2>Tesla sign-in result</h2>
+<p>Copy the code below and paste it into the terminal when asked (or run <code>scripts/oauth-exchange.sh '&lt;code&gt;'</code>). The code expires in a few minutes.</p>
+<pre id="code" style="white-space:pre-wrap;word-break:break-all;background:#eee;padding:1em"></pre>
+<script>
+const p = new URLSearchParams(location.search);
+document.getElementById('code').textContent = p.get('code') || ('No code found. ' + (p.get('error') || '') + ' ' + (p.get('error_description') || ''));
+</script>
+</body></html>
